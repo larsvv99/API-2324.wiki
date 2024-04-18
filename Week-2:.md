@@ -18,12 +18,14 @@ Een van de unieke kenmerken van mijn ontwerp was de mogelijkheid voor gebruikers
 
 ### HTML (Liquid)
 Mijn plan was om een `ul` vol met `li` te laden om telkens 20 verschillende albums in te laden(20 is de max.). Ik ben alleen eerst begonnen om te kijken of de code die ik heb geschreven zou werken. 
+
 <img width="641" alt="Scherm­afbeelding 2024-04-18 om 16 34 42" src="https://github.com/larsvv99/API-2324/assets/112852815/71a68b5c-5fa7-4fcc-9d69-f791cea068fd">
 
 ### CSS
 Ik heb qua styling nog weinig code en is meer een focuspunt voor volgende week. Toch heb ik al wel een kleine opzet gemaakt lokaal om te kijken hoe ik dit zou doen. Hier zie je al enigszins het concept terug.
-<img width="1792" alt="Scherm­afbeelding 2024-04-18 om 16 37 41" src="https://github.com/larsvv99/API-2324/assets/112852815/b814e6a3-93df-4cb1-88f9-8a007be8c5ad">
+
 <img width="1789" alt="Scherm­afbeelding 2024-04-18 om 16 37 29" src="https://github.com/larsvv99/API-2324/assets/112852815/8873ce1e-3ba5-40a3-9a0b-56fa5a488921">
+<img width="1792" alt="Scherm­afbeelding 2024-04-18 om 16 37 41" src="https://github.com/larsvv99/API-2324/assets/112852815/b814e6a3-93df-4cb1-88f9-8a007be8c5ad">
 
 ### JS
 Zoals ik eerder heb verteld is Javascript het voornaamste geweest wat ik deze week heb gedaan.
@@ -41,9 +43,11 @@ Voor het ophalen van random albums ben ik eerst met de album link van de spotify
 <img width="467" alt="Scherm­afbeelding 2024-04-15 om 11 32 12" src="https://github.com/larsvv99/API-2324/assets/112852815/1f4fe471-2ddd-4c48-8b52-664068d154e9">
 
 Uiteindelijk kwam ik erachter dat je met de search link elke keer 20 albums kan ophalen, je kan bijvoorbeeld zoeken op een letter die in een titel zit en de de offset de de hoeveelste pagina eigenlijk randomizen. Daarvoor heb ik twee functies geschreven zodat je elke keer een andere letter zoekt en ook elke keer een andere offset gebruikt hierdoor haal ik telkens andere muziek op.
+
 <img width="914" alt="Scherm­afbeelding 2024-04-15 om 11 32 36" src="https://github.com/larsvv99/API-2324/assets/112852815/6e91260f-7595-42af-b307-6efc4ae06b6e">
 
 ## Wat ga ik doen?
 - Stylen met CSS
 - Inladen met styling
 - Details inladen
+- Responsive maken
