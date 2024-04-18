@@ -1,4 +1,4 @@
-# Van lokaal, naar op de server.
+# Styling, veranderingen en handige tips
 Deze week ben ik aan de slag gegaan met de styling van de website. Ik had al een klein beetje styling lokaal staan en wilde dat nu implementeren in het project. Tijdens deze week ben ik ook tegen een aantal dingen aangelopen. Zoals het moeilijk kunnen vinden van dingen in mijn CSS. Het positioneren van dingen en het gebruiken van de juiste html elementen.
 
 <img width="1792" alt="Scherm­afbeelding 2024-04-18 om 17 39 37" src="https://github.com/larsvv99/API-2324/assets/112852815/ab03ecef-a8d1-4c71-a114-a7daeb0343f6">
