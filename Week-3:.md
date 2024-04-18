@@ -1,6 +1,9 @@
 # Van lokaal, naar op de server.
 Deze week ben ik aan de slag gegaan met de styling van de website. Ik had al een klein beetje styling lokaal staan en wilde dat nu implementeren in het project. Tijdens deze week ben ik ook tegen een aantal dingen aangelopen. Zoals het moeilijk kunnen vinden van dingen in mijn CSS. Het positioneren van dingen en het gebruiken van de juiste html elementen.
 
+<img width="1792" alt="Scherm­afbeelding 2024-04-18 om 17 39 37" src="https://github.com/larsvv99/API-2324/assets/112852815/ab03ecef-a8d1-4c71-a114-a7daeb0343f6">
+<img width="1791" alt="Scherm­afbeelding 2024-04-18 om 17 40 00" src="https://github.com/larsvv99/API-2324/assets/112852815/31875faf-cf49-49ad-99d6-9d0ab96d83d0">
+
 ## Code
 
 ### HTML(Liquid)
@@ -14,6 +17,13 @@ Cyd heeft mij ook benadrukt dat het werken met classes en id's veel lekkerder en
 <img width="468" alt="Scherm­afbeelding 2024-04-18 om 17 20 28" src="https://github.com/larsvv99/API-2324/assets/112852815/00a36815-9a46-4c21-8430-a02a56c73b6d">
 
 ### Javascript
+Ook heb ik Javascript nog wat gecodeerd het eerste stukje is om te zorgen dat er een classlist wordt toegevoegd aan de article zodat ik met styling aan de bak kan gaan. Deze zet ik op het article zodat ik dan ook alles daarin kan stylen wanneer dit actief is.
+
+<img width="643" alt="Scherm­afbeelding 2024-04-18 om 17 36 01" src="https://github.com/larsvv99/API-2324/assets/112852815/71382bf4-ecd2-488b-9b29-4c0bfbb2d59e">
+
+Dan heb ik nog een functie geschreven dat wanneer je op de play knop drukt de plaat gaat draaien. Ook wordt hierbij de het plaatje van de play button vervangen door een pause button.
+
+<img width="670" alt="Scherm­afbeelding 2024-04-18 om 17 35 51" src="https://github.com/larsvv99/API-2324/assets/112852815/f61e5819-7736-4bc9-bfd9-1563caf121ca">
 
 ## Wat ga ik doen?
 * Evt. nog een extra detailpagina
